@@ -45,8 +45,10 @@ uvicorn = ">=0.31.1,<1"
 prometheus-client = ">=0.20,<2"
 # Transitive, via the MCP SDK (mcp 2.x requires opentelemetry-api):
 # GHSA-xcq7-p3pf-p88h affects releases before 1.45.1, and poetry.lock
-# held 1.44.0. Floored so no affected release resolves.
-opentelemetry-api = ">=1.45.1,<2"
+# held 1.44.0. GHSA-mf5v-w3w3-f6cg (quadratic traceparent parsing)
+# affects releases through 1.45.1, fixed in 1.45.2. Floored so no
+# affected release resolves.
+opentelemetry-api = ">=1.45.2,<2"
 # Optional OpenTelemetry tracing (camt053_mcp.tracing), gated behind the
 # ``otel`` extra. The base install pulls in NEITHER package; tracing is
 # entirely opt-in and imported lazily. opentelemetry-api is pulled in

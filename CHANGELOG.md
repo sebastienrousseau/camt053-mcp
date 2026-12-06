@@ -7,8 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.0.27] - 2026-12-06
-
 ### Changed
 
 - The shared suite conformance file is split by theme into
@@ -779,7 +777,6 @@ Total tools: **13** (up from 11). Part of the v0.0.6 batch tracked in
 - Runnable example (`examples/mcp_tools.py`) invoking the tools in-process
 
 [Unreleased]: https://github.com/sebastienrousseau/camt053-mcp/compare/v0.0.24...HEAD
-[0.0.27]: https://github.com/sebastienrousseau/camt053-mcp/releases/tag/v0.0.27
 [0.0.26]: https://github.com/sebastienrousseau/camt053-mcp/releases/tag/v0.0.26
 [0.0.25]: https://github.com/sebastienrousseau/camt053-mcp/releases/tag/v0.0.25
 [0.0.24]: https://github.com/sebastienrousseau/camt053-mcp/releases/tag/v0.0.24

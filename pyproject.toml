@@ -103,7 +103,7 @@ build-backend = "poetry.core.masonry.api"
 # everywhere. Excluded for the same reason any generated file is.
 [tool.black]
 line-length = 79
-extend-exclude = "tests/test_suite_conformance\\.py"
+extend-exclude = "tests/test_suite_conformance.*\\.py"
 target-version = ['py311']
 
 [tool.pytest.ini_options]
@@ -156,7 +156,7 @@ ignore = ["E501"]
 "tests/conftest.py" = ["E402"]
 # Vendored and byte-pinned (see [tool.black]): its 3.10 tomli fallback
 # is fixed in the canonical copy, not here.
-"tests/test_suite_conformance.py" = ["UP036"]
+"tests/test_suite_conformance*.py" = ["UP036"]
 
 [tool.ruff.format]
 quote-style = "double"

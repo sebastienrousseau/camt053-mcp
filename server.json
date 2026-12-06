@@ -6,12 +6,12 @@
     "url": "https://github.com/sebastienrousseau/camt053-mcp",
     "source": "github"
   },
-  "version": "0.0.26",
+  "version": "0.0.27",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "camt053-mcp",
-      "version": "0.0.26",
+      "version": "0.0.27",
       "transport": {
         "type": "stdio"
       }

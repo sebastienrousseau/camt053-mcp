@@ -27,7 +27,7 @@ discover message types and return reasons, inspect input schemas, validate
 records and financial identifiers, parse incoming statements, and generate
 validated reversing-entry XML, all from your favourite MCP client.
 
-> **Latest release: v0.0.26**: released with the camt053 suite 0.0.26
+> **Latest release: v0.0.27**: released with the camt053 suite 0.0.27
 > (core, loaders, writer, language server and this server on one
 > version). Declares uvicorn, starlette and pydantic, which it imports
 > directly, and takes the development-tool updates; 24 MCP tools over

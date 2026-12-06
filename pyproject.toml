@@ -97,7 +97,7 @@ requires = ["poetry-core"]
 build-backend = "poetry.core.masonry.api"
 
 # tests/test_suite_conformance.py is generated and vendored from one
-# canonical copy shared by all 32 repositories, and checksummed by its own
+# canonical copy shared across the suite, and checksummed by its own
 # test. The suite uses three different line lengths, so letting each
 # repository's formatter rewrite it would make the checksum unsatisfiable
 # everywhere. Excluded for the same reason any generated file is.

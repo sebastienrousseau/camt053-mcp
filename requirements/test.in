@@ -26,7 +26,7 @@ opentelemetry-exporter-otlp-proto-http>=1.20,<2
 # sqlite-vec index over the curated rulebook clauses. Not part of the base
 # install.
 sqlite-vec>=0.1.6,<0.2
-urllib3>=2.8.0
+urllib3>=2.8.1
 # opentelemetry-api (via mcp): GHSA-xcq7-p3pf-p88h, fixed in 1.45.1;
 # GHSA-mf5v-w3w3-f6cg (quadratic traceparent parsing), fixed in 1.45.2.
 opentelemetry-api>=1.45.2,<2

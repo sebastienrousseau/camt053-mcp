@@ -20,16 +20,13 @@
     "cyclomatic": 14
   },
   "camt053_mcp/server.py": {
-    "file_lines": 1870
+    "file_lines": 1803
   },
   "camt053_mcp/server.py::_bank_session_payload": {
     "lines": 64
   },
   "camt053_mcp/server.py::_fee_anomalies": {
     "cyclomatic": 12
-  },
-  "camt053_mcp/server.py::_parse_args": {
-    "lines": 65
   },
   "camt053_mcp/transport.py::run_http": {
     "lines": 69

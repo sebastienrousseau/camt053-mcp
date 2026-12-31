@@ -7,8 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- A manual page, `camt053-mcp(1)`. `make man` generates it from the
+  parser of the command line, with `scripts/gen_cli_docs.py`; what the
+  parser does not know (exit status, examples) is in
+  `scripts/man_pages.py`. A test compares the page with `--help`, in both
+  directions.
+- `GNUmakefile`: `make install` and `make uninstall` with `PREFIX` and
+  `DESTDIR` for the launcher and its page, as in pain001. `make man-check`,
+  run in CI, installs into an empty folder and fails when a program has
+  no page or `man` gives a warning.
+
 ### Changed
 
+- With GNU make, `make install` is now the Unix install. For the Python
+  dependencies, use `make dev` or `poetry install`.
+- The parser of the command line moves from `server.py` to
+  `camt053_mcp/_args.py`; the options are the same.
+- Dependency updates folded from Dependabot (#195, #196, #197): mcp
+  2.4.1, starlette 1.11.2, urllib3 2.8.1 and ruff 0.17.8; filelock 4.7.0
+  in the build tree; and a new digest for the ClusterFuzzLite base image.
 - The shared suite conformance file is split by theme into
   `tests/test_suite_conformance.py` (versioning, the coverage gate, the
   Python floor) and `tests/test_suite_conformance_tooling.py` (shipped
